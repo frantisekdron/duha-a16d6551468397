@@ -1,0 +1,9 @@
+Vosk-Browser 0.0.8 by ccoreilly / Vosk API, Apache License 2.0
+https://github.com/ccoreilly/vosk-browser
+https://github.com/alphacep/vosk-api
+US English model for mobile Vosk applications, vosk-model-small-en-us-0.15.
+Copyright 2020 Alpha Cephei Inc. Licensed under Apache License 2.0.
+Repacked as a gzip-compressed tar archive for the browser.
+https://alphacephei.com/vosk/models
+See LICENSE-2.0.txt for license terms.
+The included Web Worker is served as a separate script. Its code is unchanged.
